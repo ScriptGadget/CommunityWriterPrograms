@@ -86,9 +86,6 @@ A list of companies that have paid Developer Community Writer Programs.
 - [PHP Architect](https://www.phparch.com/editorial/write-for-us/) - $175 per piece
   > Thought leadership and technical articles about PHP. Note that the page now states they do not accept guest bloggers for the online publication; pitch article or book concepts for the monthly magazine instead.
 
-- [QuickNode](https://quicknode.notion.site/quicknode/QuickNode-Authorship-Program-d808a87ee50b48c9a16ed19b13e09115) - $350 per piece
-  > Get paid to write articles about cryptocurrencies and web3/blockchain.
-
 - [SaturnCloud](https://saturncloud.io/write-for-us/) - $300+ per article
   > Technical tutorials, guides, opinions and case studies on Python and data science.
 
@@ -143,6 +140,8 @@ A list of companies that have paid Developer Community Writer Programs.
 - [Twilio](https://www.twilio.com/en-us/voices) - $650 per piece
   > The page states they are not accepting new applications for the Developer Voices program at this time, and to check back for updates.
 
+- [QuickNode](https://quicknode.notion.site/quicknode/QuickNode-Authorship-Program-d808a87ee50b48c9a16ed19b13e09115) - $350 per piece
+  > The landing page states they are not accepting new applgications and to check back for updates.
 
 ## Resources with similar lists
 - [Who Pays Technical Writers](https://whopaystechnicalwriters.com/)
