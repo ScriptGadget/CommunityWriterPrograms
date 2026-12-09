@@ -11,9 +11,6 @@ A list of companies that have paid Developer Community Writer Programs.
 
 ## ✅ Active
 
-- [Airbyte](https://airbyte.com/community/write-for-the-community) - $900 per article of about 1500 words.
-  > Data engineering tutorials, tutorials that cover Airbyte use cases and features.
-
 - [Amezmo](https://www.amezmo.com/write-for-amemzo) - $300 per article
   > Technical tutorials, guides, opinions and case studies on PHP hosting and general web development tutorials.
 
@@ -130,6 +127,9 @@ A list of companies that have paid Developer Community Writer Programs.
 
 
 ## ⏸️ Paused 
+
+- [Airbyte](https://airbyte.com/community/write-for-the-community) - $900 per article of about 1500 words.
+  > The landing page is still there, but the repository is either private now or deleted. The typeform was moved then closed.
 
 - [Solace](https://solace.com/scholars/) - $300 per piece
   > The Scholars page states "Submissions Paused – Program Under Construction".
