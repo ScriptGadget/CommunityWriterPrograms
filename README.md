@@ -17,9 +17,6 @@ A list of companies that have paid Developer Community Writer Programs.
 - [AppSignal](https://blog.appsignal.com/write-for-us) - $300 per article
   > Cover topics in full-stack web development.
 
-- [Bugfender](https://bugfender.com/blog/write-for-us/) - Up to $500 per article
-  > Mobile development, Frontend development, and any other dev focused content. Tutorials, guides, and tech articles.
-
 - [Civo](https://www.civo.com/write-for-us) - $200-$500 per piece
   > Write a tutorial or how-to guide at Civo and get paid.
 
@@ -127,6 +124,9 @@ A list of companies that have paid Developer Community Writer Programs.
 
 - [Airbyte](https://airbyte.com/community/write-for-the-community) - $900 per article of about 1500 words.
   > The landing page is still there, but the repository is either private now or deleted. The typeform was moved then closed.
+
+- [Bugfender](https://bugfender.com/blog/write-for-us/) - Up to $500 per article
+  > The landing page states "POSITIONS FILLED: CURRENTLY, WE ARE NOT LOOKING FOR NEW WRITERS, BUT YOU CAN SUBMIT YOUR APPLICATION FOR FUTURE CONSIDERATION."
 
 - [Solace](https://solace.com/scholars/) - $300 per piece
   > The Scholars page states "Submissions Paused – Program Under Construction".
